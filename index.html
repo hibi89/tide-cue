@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tide Cue — A light for the last boat</title>
+<style>
+*{box-sizing:border-box}body{background:#061321;color:#eef2ed;font:16px/1.5 system-ui;margin:0 auto;padding:18px;max-width:1290px}canvas{display:block;width:100%;border-radius:18px}section{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:14px auto}button,input{border:1px solid #476577;border-radius:9px;background:#0f283b;color:white;font:inherit;padding:11px 16px;min-width:0}input[type=password]{width:230px}button{cursor:pointer}button:disabled{opacity:.46;cursor:default}button#go{color:#172639;background:#ffbf69;font-weight:700}button#stop{color:#ffb1a4}label{cursor:pointer}small,p{font-size:14px;color:#b4cddd;margin:7px 0}output{color:#ffcd7f}input[type=checkbox]{accent-color:#fcb85d}a{color:#96e7de}
+</style>
+<canvas width=1920 height=1080 aria-label="At dusk a fishing boat follows your blink signals toward a lighthouse"></canvas>
+<section><button id="practice">Preview · no camera</button><input type=password autocomplete=off placeholder="Presage API key" id="key" aria-label="Presage API key"><button id="go" disabled>Start camera</button><button disabled id="stop">Stop & clear</button><output id="msg">Camera off</output></section>
+<p>SmartSpectra uses your default webcam to detect blinks. This app keeps no camera frames or key on disk. SDK telemetry off. Presage handles SDK authentication and usage under its terms. Only use your free allowance. No medical interpretation.</p>
+<label><input type=checkbox id="consent"> I am alone and consent to camera processing for this session (max 60s).</label><br>
+<label><input type=checkbox id="capture"> Save the scene and blink indicators locally as a silent demo. No webcam image, desktop or microphone.</label>
+<p>Play alone. Choose recording only if you want a local WebM. Start the camera and blink naturally, about two seconds apart. Preview uses simulated cues.</p>
+<script src="/scene.js"></script><script src="/app.js"></script></html>

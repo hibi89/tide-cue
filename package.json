@@ -1,0 +1,15 @@
+{
+  "name": "tidecue",
+  "version": "1.0.0",
+  "description": "Guide a fishing boat home with three blinks.",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --test test.cjs"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "@smartspectra/node-sdk": "^3.5.0"
+  },
+  "private": true
+}
